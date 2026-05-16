@@ -1,0 +1,17 @@
+.section1 {
+    background-image: url(img/bed.png);
+    width: 1440px;
+    height: 698px;
+    text-align: center;
+    color: white;
+}
+
+.navy {
+    display: flex;
+    gap: 20px;
+}
+
+header img {
+    margin-left: 40%;
+    margin-top: -175px;
+}
